@@ -1,0 +1,8 @@
+{
+  "date_anchors": ["Northfield", "Delta Builders"],
+  "counts": ["lesson sets", "editions"],
+  "banned_phrases": [
+    {"phrase": "supervised the site", "why": "An intern assists with supervision."}
+  ],
+  "pick_one": [["Quality Analyst", "QA Analyst"]]
+}
